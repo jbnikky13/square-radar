@@ -1,25 +1,5 @@
 [
   {
-    "title": "Why One Math Proof Has AI Experts Warning Humans Might Soon Lose Control",
-    "description": "Alexandr Wang says Claude’s role in a verified Riemann Hypothesis proof signals a turning point, warning that powerful self-improving AI systems could advance faster than people can supervise them.",
-    "link": "https://decrypt.co/383846/why-one-math-proof-ai-experts-warning-humans-lose-control",
-    "source": "Decrypt",
-    "series": "I Tested It",
-    "slot": "morning",
-    "date": "2026-11-24",
-    "timestamp": "2026-11-24T03:59:41.528Z"
-  },
-  {
-    "title": "Grayscale calls Bitcoin ‘oversold’ at $62K but warns of AI risks",
-    "description": "Grayscale said Bitcoin’s bear market was its longest on record at 411 days and counting, though the 56% drop was the smallest percentage decline. ]]>",
-    "link": "https://cointelegraph.com/markets/bitcoin-oversold-ai-risks-grayscale?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "Open Question",
-    "slot": "evening",
-    "date": "2026-11-24",
-    "timestamp": "2026-11-24T16:06:57.367Z"
-  },
-  {
     "title": "CFTC sets new prediction market rules as more firms seek US entry",
     "description": "The US regulator has approved permanent reporting rules for certain event contracts as more companies look to launch prediction markets. ]]>",
     "link": "https://cointelegraph.com/news/cftc-new-prediction-market-rules-firms-seek-us-entry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -98,5 +78,15 @@
     "slot": "morning",
     "date": "2026-11-28",
     "timestamp": "2026-11-28T01:32:07.785Z"
+  },
+  {
+    "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
+    "description": "Brazil’s stock exchange is working with six major financial institutions on a real-backed stablecoin that could launch as early as the first quarter of 2027. ]]>",
+    "link": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+    "source": "Cointelegraph",
+    "series": "Open Question",
+    "slot": "evening",
+    "date": "2026-11-28",
+    "timestamp": "2026-11-28T20:26:32.173Z"
   }
 ]
