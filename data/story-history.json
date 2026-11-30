@@ -1,45 +1,5 @@
 [
   {
-    "title": "CFTC sets new prediction market rules as more firms seek US entry",
-    "description": "The US regulator has approved permanent reporting rules for certain event contracts as more companies look to launch prediction markets. ]]>",
-    "link": "https://cointelegraph.com/news/cftc-new-prediction-market-rules-firms-seek-us-entry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "Open Question",
-    "slot": "evening",
-    "date": "2026-11-24",
-    "timestamp": "2026-11-24T22:39:52.054Z"
-  },
-  {
-    "title": "BlackRock launches tokenized money market fund accepting stablecoins in Hong Kong",
-    "description": "The tokenized fund launched with approximately $100 million in assets, with Standard Chartered and Ant International participating as seed investors. ]]>",
-    "link": "https://cointelegraph.com/news/blackrock-launches-tokenized-money-market-fund-stablecoins-hong-kong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "Africa Crypto Lens",
-    "slot": "morning",
-    "date": "2026-11-25",
-    "timestamp": "2026-11-25T02:38:10.443Z"
-  },
-  {
-    "title": "Bitcoin ETFs near $5B in record monthly outflows amid AI stock rout",
-    "description": "US spot Bitcoin ETFs have recorded $4.94 billion in November net outflows, exceeding the previous monthly record of $4.51 billion set in June. ]]>",
-    "link": "https://cointelegraph.com/markets/bitcoin-etfs-near-record-5-billion-monthly-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "Open Question",
-    "slot": "evening",
-    "date": "2026-11-25",
-    "timestamp": "2026-11-25T21:53:50.365Z"
-  },
-  {
-    "title": "China's Google Just Released Its Fast New AI Model for Free",
-    "description": "Baidu has released the weights of its new high-speed reasoning model, giving developers a commercially usable alternative to proprietary AI services from OpenAI, Google, and Anthropic",
-    "link": "https://decrypt.co/384015/china-google-released-fast-new-ai-model-free-baidu-ernie",
-    "source": "Decrypt",
-    "series": "Crypto Nobody Explained Properly",
-    "slot": "morning",
-    "date": "2026-11-26",
-    "timestamp": "2026-11-26T01:52:16.420Z"
-  },
-  {
     "title": "Standard Chartered's Zodia Custody Says Hackers Accessed Client Contact Details",
     "description": "The crypto custodian said an unauthorized party accessed some client and staff names and emails, but found no unauthorized transactions.",
     "link": "https://decrypt.co/384033/standard-chartereds-zodia-custody-says-hackers-accessed-client-contact-details",
@@ -88,5 +48,15 @@
     "slot": "evening",
     "date": "2026-11-28",
     "timestamp": "2026-11-28T20:26:32.173Z"
+  },
+  {
+    "title": "Morning Minute: AI Encryption Panic—Real or FUD?",
+    "description": "Fear spread over the holiday weekend that “crypto is cracked” culminating in the stealth CIRG launch—but do the concerns have any merit?",
+    "link": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
+    "source": "Decrypt",
+    "series": "Open Question",
+    "slot": "evening",
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T17:16:58.844Z"
   }
 ]
