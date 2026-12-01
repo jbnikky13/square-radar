@@ -1,25 +1,5 @@
 [
   {
-    "title": "Standard Chartered's Zodia Custody Says Hackers Accessed Client Contact Details",
-    "description": "The crypto custodian said an unauthorized party accessed some client and staff names and emails, but found no unauthorized transactions.",
-    "link": "https://decrypt.co/384033/standard-chartereds-zodia-custody-says-hackers-accessed-client-contact-details",
-    "source": "Decrypt",
-    "series": "Open Question",
-    "slot": "evening",
-    "date": "2026-11-26",
-    "timestamp": "2026-11-26T21:47:38.652Z"
-  },
-  {
-    "title": "Binance completes withdrawal recovery four weeks after $6.3B hack",
-    "description": "The announcement concludes a phased withdrawal recovery that began on Nov. 1, when Binance restored Bitcoin withdrawals following the record crypto theft. ]]>",
-    "link": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "What I'm Watching",
-    "slot": "morning",
-    "date": "2026-11-27",
-    "timestamp": "2026-11-27T01:50:20.556Z"
-  },
-  {
     "title": "AI is driving a flood of crypto bug reports. Now it’s helping sort them",
     "description": "Bug bounty platform HackerOne said it’s increasing its triage throughput with AI agents after a record quarter of reports in the third quarter. ]]>",
     "link": "https://cointelegraph.com/news/ai-driving-flood-of-crypto-bug-reports-now-helping-sort-them?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -58,5 +38,15 @@
     "slot": "evening",
     "date": "2026-11-30",
     "timestamp": "2026-11-30T17:16:58.844Z"
+  },
+  {
+    "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+    "description": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain.",
+    "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+    "source": "Decrypt",
+    "series": "I Tested It",
+    "slot": "morning",
+    "date": "2026-12-01",
+    "timestamp": "2026-12-01T02:51:05.654Z"
   }
 ]
