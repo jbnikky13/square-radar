@@ -1,35 +1,5 @@
 [
   {
-    "title": "AI is driving a flood of crypto bug reports. Now it’s helping sort them",
-    "description": "Bug bounty platform HackerOne said it’s increasing its triage throughput with AI agents after a record quarter of reports in the third quarter. ]]>",
-    "link": "https://cointelegraph.com/news/ai-driving-flood-of-crypto-bug-reports-now-helping-sort-them?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "Open Question",
-    "slot": "evening",
-    "date": "2026-11-27",
-    "timestamp": "2026-11-27T21:30:44.016Z"
-  },
-  {
-    "title": "Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data",
-    "description": "The intrusion at Cloud One, discovered during a system upgrade, has prompted a Cyber Command damage assessment and disrupted the platform that runs air-defense radar feeds, munitions tracking and personnel data.",
-    "link": "https://decrypt.co/384174/us-air-force-hack-cloud-system-air-defense-munitions-data",
-    "source": "Decrypt",
-    "series": "$10 Experiment",
-    "slot": "morning",
-    "date": "2026-11-28",
-    "timestamp": "2026-11-28T01:32:07.785Z"
-  },
-  {
-    "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
-    "description": "Brazil’s stock exchange is working with six major financial institutions on a real-backed stablecoin that could launch as early as the first quarter of 2027. ]]>",
-    "link": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "Open Question",
-    "slot": "evening",
-    "date": "2026-11-28",
-    "timestamp": "2026-11-28T20:26:32.173Z"
-  },
-  {
     "title": "Morning Minute: AI Encryption Panic—Real or FUD?",
     "description": "Fear spread over the holiday weekend that “crypto is cracked” culminating in the stealth CIRG launch—but do the concerns have any merit?",
     "link": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
@@ -58,5 +28,15 @@
     "slot": "morning",
     "date": "2026-12-01",
     "timestamp": "2026-12-01T08:37:59.731Z"
+  },
+  {
+    "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+    "description": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
+    "link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
+    "source": "Decrypt",
+    "series": "Crypto Nobody Explained Properly",
+    "slot": "morning",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T05:26:06.966Z"
   }
 ]
