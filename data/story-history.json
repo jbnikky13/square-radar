@@ -48,5 +48,15 @@
     "slot": "evening",
     "date": "2026-12-03",
     "timestamp": "2026-12-03T19:44:41.581Z"
+  },
+  {
+    "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+    "description": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.",
+    "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+    "source": "Decrypt",
+    "series": "What I'm Watching",
+    "slot": "morning",
+    "date": "2026-12-04",
+    "timestamp": "2026-12-04T06:12:57.125Z"
   }
 ]
