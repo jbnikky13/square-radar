@@ -1,25 +1,5 @@
 [
   {
-    "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
-    "description": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain.",
-    "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
-    "source": "Decrypt",
-    "series": "I Tested It",
-    "slot": "morning",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T02:51:05.654Z"
-  },
-  {
-    "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
-    "description": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion. ]]>",
-    "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "I Tested It",
-    "slot": "morning",
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T08:37:59.731Z"
-  },
-  {
     "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
     "description": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
     "link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
@@ -68,5 +48,15 @@
     "slot": "morning",
     "date": "2026-12-05",
     "timestamp": "2026-12-05T01:06:30.618Z"
+  },
+  {
+    "title": "The Nvidia Bump Is Mostly Gone for Cerebras Stock",
+    "description": "A blockbuster Nvidia partnership sent Cerebras soaring, then one bad Friday wiped out most of the gain. The real threat to the stock has nothing to do with the deal, and it sits in two customers' hands.",
+    "link": "https://247wallst.com/investing/2026/12/05/the-nvidia-bump-is-mostly-gone-for-cerebras-stock/?.tsrc=rss",
+    "source": "Yahoo Finance Stocks",
+    "series": "Business & Markets",
+    "slot": "afternoon",
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T14:37:08.150Z"
   }
 ]
