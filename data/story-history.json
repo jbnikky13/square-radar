@@ -58,5 +58,15 @@
     "slot": "evening",
     "date": "2026-12-04",
     "timestamp": "2026-12-04T21:04:21.611Z"
+  },
+  {
+    "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+    "description": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
+    "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+    "source": "Decrypt",
+    "series": "$10 Experiment",
+    "slot": "morning",
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T01:06:30.618Z"
   }
 ]
