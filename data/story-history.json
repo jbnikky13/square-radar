@@ -1,15 +1,5 @@
 [
   {
-    "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-    "description": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.",
-    "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-    "source": "Decrypt",
-    "series": "What I'm Watching",
-    "slot": "morning",
-    "date": "2026-12-04",
-    "timestamp": "2026-12-04T06:12:57.125Z"
-  },
-  {
     "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
     "description": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears. ]]>",
     "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -68,5 +58,15 @@
     "slot": "morning",
     "date": "2026-12-08",
     "timestamp": "2026-12-08T06:09:37.550Z"
+  },
+  {
+    "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+    "description": "Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions. ]]>",
+    "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+    "source": "Cointelegraph",
+    "series": "Open Question",
+    "slot": "evening",
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T17:02:04.113Z"
   }
 ]
