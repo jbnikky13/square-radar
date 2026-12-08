@@ -58,5 +58,15 @@
     "slot": "morning",
     "date": "2026-12-08",
     "timestamp": "2026-12-08T02:25:54.191Z"
+  },
+  {
+    "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+    "description": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken. ]]>",
+    "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+    "source": "Cointelegraph",
+    "series": "I Tested It",
+    "slot": "morning",
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T06:09:37.550Z"
   }
 ]
