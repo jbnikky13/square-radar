@@ -1,15 +1,5 @@
 [
   {
-    "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-    "description": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears. ]]>",
-    "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "Open Question",
-    "slot": "evening",
-    "date": "2026-12-04",
-    "timestamp": "2026-12-04T21:04:21.611Z"
-  },
-  {
     "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
     "description": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
     "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
@@ -68,5 +58,15 @@
     "slot": "evening",
     "date": "2026-12-08",
     "timestamp": "2026-12-08T17:02:04.113Z"
+  },
+  {
+    "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+    "description": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.",
+    "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+    "source": "Decrypt",
+    "series": "Africa Crypto Lens",
+    "slot": "morning",
+    "date": "2026-12-09",
+    "timestamp": "2026-12-08T23:41:32.967Z"
   }
 ]
