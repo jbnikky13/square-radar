@@ -1,25 +1,5 @@
 [
   {
-    "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-    "description": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
-    "link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
-    "source": "Decrypt",
-    "series": "Crypto Nobody Explained Properly",
-    "slot": "morning",
-    "date": "2026-12-03",
-    "timestamp": "2026-12-03T05:26:06.966Z"
-  },
-  {
-    "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-    "description": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.",
-    "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
-    "source": "Decrypt",
-    "series": "Open Question",
-    "slot": "evening",
-    "date": "2026-12-03",
-    "timestamp": "2026-12-03T19:44:41.581Z"
-  },
-  {
     "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
     "description": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.",
     "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
@@ -68,5 +48,15 @@
     "slot": "evening",
     "date": "2026-12-05",
     "timestamp": "2026-12-05T20:46:30.924Z"
+  },
+  {
+    "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+    "description": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022. ]]>",
+    "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+    "source": "Cointelegraph",
+    "series": "I Tested It",
+    "slot": "morning",
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T02:25:54.191Z"
   }
 ]
