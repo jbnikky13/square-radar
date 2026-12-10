@@ -1,15 +1,5 @@
 [
   {
-    "title": "Binance announces post-quantum upgrade for blockchain security",
-    "description": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work. ]]>",
-    "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "Open Question",
-    "slot": "evening",
-    "date": "2026-12-05",
-    "timestamp": "2026-12-05T20:46:30.924Z"
-  },
-  {
     "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
     "description": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022. ]]>",
     "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -58,5 +48,15 @@
     "slot": "evening",
     "date": "2026-12-09",
     "timestamp": "2026-12-09T19:15:07.216Z"
+  },
+  {
+    "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+    "description": "A new bill would criminalize transactions using anonymity-enhancing crypto and make holders declare self-custody wallets over €50,000.",
+    "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
+    "source": "Decrypt",
+    "series": "Crypto Nobody Explained Properly",
+    "slot": "morning",
+    "date": "2026-12-10",
+    "timestamp": "2026-12-10T03:26:46.148Z"
   }
 ]
