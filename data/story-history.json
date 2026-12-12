@@ -1,15 +1,5 @@
 [
   {
-    "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
-    "description": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022. ]]>",
-    "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "I Tested It",
-    "slot": "morning",
-    "date": "2026-12-08",
-    "timestamp": "2026-12-08T02:25:54.191Z"
-  },
-  {
     "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
     "description": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken. ]]>",
     "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -98,5 +88,15 @@
     "slot": "evening",
     "date": "2026-12-11",
     "timestamp": "2026-12-11T22:15:03.631Z"
+  },
+  {
+    "title": "Ledger finds 7 more apps affected by private key vulnerability",
+    "description": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability. ]]>",
+    "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+    "source": "Cointelegraph",
+    "series": "$10 Experiment",
+    "slot": "morning",
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12T06:00:25.543Z"
   }
 ]
