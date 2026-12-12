@@ -1,25 +1,5 @@
 [
   {
-    "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-    "description": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken. ]]>",
-    "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "I Tested It",
-    "slot": "morning",
-    "date": "2026-12-08",
-    "timestamp": "2026-12-08T06:09:37.550Z"
-  },
-  {
-    "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
-    "description": "Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions. ]]>",
-    "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "Open Question",
-    "slot": "evening",
-    "date": "2026-12-08",
-    "timestamp": "2026-12-08T17:02:04.113Z"
-  },
-  {
     "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
     "description": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.",
     "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
@@ -98,5 +78,15 @@
     "slot": "morning",
     "date": "2026-12-12",
     "timestamp": "2026-12-12T06:00:25.543Z"
+  },
+  {
+    "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+    "description": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored. ]]>",
+    "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+    "source": "Cointelegraph",
+    "series": "Open Question",
+    "slot": "evening",
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12T20:57:17.334Z"
   }
 ]
