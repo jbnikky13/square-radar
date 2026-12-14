@@ -1,55 +1,5 @@
 [
   {
-    "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
-    "description": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.",
-    "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
-    "source": "Decrypt",
-    "series": "Africa Crypto Lens",
-    "slot": "morning",
-    "date": "2026-12-09",
-    "timestamp": "2026-12-08T23:41:32.967Z"
-  },
-  {
-    "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-    "description": "AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find cheaper ways to run increasingly complex tasks.",
-    "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
-    "source": "Decrypt",
-    "series": "Open Question",
-    "slot": "evening",
-    "date": "2026-12-09",
-    "timestamp": "2026-12-09T19:15:07.216Z"
-  },
-  {
-    "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
-    "description": "A new bill would criminalize transactions using anonymity-enhancing crypto and make holders declare self-custody wallets over €50,000.",
-    "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
-    "source": "Decrypt",
-    "series": "Crypto Nobody Explained Properly",
-    "slot": "morning",
-    "date": "2026-12-10",
-    "timestamp": "2026-12-10T03:26:46.148Z"
-  },
-  {
-    "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
-    "description": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days. ]]>",
-    "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "Crypto Nobody Explained Properly",
-    "slot": "morning",
-    "date": "2026-12-10",
-    "timestamp": "2026-12-10T07:44:57.580Z"
-  },
-  {
-    "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-    "description": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable. ]]>",
-    "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "Open Question",
-    "slot": "evening",
-    "date": "2026-12-10",
-    "timestamp": "2026-12-10T21:10:47.202Z"
-  },
-  {
     "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
     "description": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027. ]]>",
     "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -88,5 +38,15 @@
     "slot": "evening",
     "date": "2026-12-12",
     "timestamp": "2026-12-12T20:57:17.334Z"
+  },
+  {
+    "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
+    "description": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027. ]]>",
+    "link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+    "source": "Cointelegraph",
+    "series": "I Tested It",
+    "slot": "morning",
+    "date": "2026-12-15",
+    "timestamp": "2026-12-14T23:06:53.268Z"
   }
 ]
