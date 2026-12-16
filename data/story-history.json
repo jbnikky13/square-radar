@@ -1,15 +1,5 @@
 [
   {
-    "title": "Ledger finds 7 more apps affected by private key vulnerability",
-    "description": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability. ]]>",
-    "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "$10 Experiment",
-    "slot": "morning",
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T06:00:25.543Z"
-  },
-  {
     "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
     "description": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored. ]]>",
     "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -38,5 +28,15 @@
     "slot": "morning",
     "date": "2026-12-16",
     "timestamp": "2026-12-16T01:26:42.939Z"
+  },
+  {
+    "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
+    "description": "The transfer comes amid a surge in activity from long-dormant Bitcoin wallets, as concerns over advances in artificial intelligence and quantum computing prompt a broader reassessment of the cryptocurrency’s security.",
+    "link": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
+    "source": "Decrypt",
+    "series": "Africa Crypto Lens",
+    "slot": "morning",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T06:02:46.774Z"
   }
 ]
