@@ -1,15 +1,5 @@
 [
   {
-    "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-    "description": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored. ]]>",
-    "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "Open Question",
-    "slot": "evening",
-    "date": "2026-12-12",
-    "timestamp": "2026-12-12T20:57:17.334Z"
-  },
-  {
     "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
     "description": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027. ]]>",
     "link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -58,5 +48,15 @@
     "slot": "evening",
     "date": "2026-12-16",
     "timestamp": "2026-12-16T16:13:01.196Z"
+  },
+  {
+    "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+    "description": "France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave. ]]>",
+    "link": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+    "source": "Cointelegraph",
+    "series": "Open Question",
+    "slot": "evening",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T21:18:40.258Z"
   }
 ]
