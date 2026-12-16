@@ -1,25 +1,5 @@
 [
   {
-    "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
-    "description": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027. ]]>",
-    "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-    "source": "Cointelegraph",
-    "series": "What I'm Watching",
-    "slot": "morning",
-    "date": "2026-12-11",
-    "timestamp": "2026-12-11T06:02:45.619Z"
-  },
-  {
-    "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
-    "description": "Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set.",
-    "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
-    "source": "Decrypt",
-    "series": "Open Question",
-    "slot": "evening",
-    "date": "2026-12-11",
-    "timestamp": "2026-12-11T22:15:03.631Z"
-  },
-  {
     "title": "Ledger finds 7 more apps affected by private key vulnerability",
     "description": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability. ]]>",
     "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -48,5 +28,15 @@
     "slot": "morning",
     "date": "2026-12-15",
     "timestamp": "2026-12-14T23:06:53.268Z"
+  },
+  {
+    "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+    "description": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
+    "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+    "source": "Decrypt",
+    "series": "Africa Crypto Lens",
+    "slot": "morning",
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T01:26:42.939Z"
   }
 ]
