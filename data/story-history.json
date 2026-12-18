@@ -108,5 +108,15 @@
     "slot": "evening",
     "date": "2026-12-18",
     "timestamp": "2026-12-18T17:47:33.996Z"
+  },
+  {
+    "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+    "description": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
+    "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+    "source": "Decrypt",
+    "series": "Open Question",
+    "slot": "evening",
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T22:14:01.855Z"
   }
 ]
